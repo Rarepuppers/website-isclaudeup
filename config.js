@@ -123,7 +123,7 @@ window.SITE = {
     {
       name: "Snack Haul",
       blurb: "Drive snack trucks and keep your cargo intact.",
-      url: "https://www.snackpackuniverse.com/apps/snack-haul/",
+      url: "/go/sponsor/snack-haul/",
       logo: "assets/snack-haul-mark.webp",
     },
   ],

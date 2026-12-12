@@ -7,7 +7,7 @@
   <meta name="description" content="Claude Code hanging, erroring or refusing to start? An ordered checklist that separates a real Claude outage from the things you can actually fix yourself." />
   <meta name="robots" content="all" />
   <link rel="canonical" href="https://isclaudeup.com/claude-code-not-working.html" />
-  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="icon" type="image/png" href="assets/icon-192.png" />
   <link rel="stylesheet" href="style.css" />
 
   <meta property="og:title" content="Claude Code Not Working? Fixes to Try Before Assuming It Is Down" />
@@ -61,6 +61,7 @@
 <script src="seasonal-appearance.js" data-rotation-offset="3"></script>
 <!-- /theme:generated -->
 
+  <script defer src="events.js"></script>
 </head>
 <body data-state="up">
   <main class="wrap legal">
@@ -69,7 +70,7 @@
 <!-- nav:generated -->
     <nav aria-label="Primary">
       <ul class="nav-links">
-        <li><a href="index.html">Status</a></li>
+        <li><a href="/">Status</a></li>
         <li><a href="history.html">History</a></li>
         <li><a href="guides.html">Guides</a></li>
         <li><a href="badge.html">Badge</a></li>
@@ -97,6 +98,10 @@
       says Claude is up, carry on.
     </p>
 
+    <h2 id="diagnose">Error 529, overloaded or timed out?</h2>
+    <p>An overloaded response can affect one model while the rest of Claude works. Save your prompt, pause and retry once with a short request. If another model works, check <a href="history.html">recent model incidents</a> before changing your setup.</p>
+    <h3>API timeout after a long request</h3>
+    <p>Check whether the operation already completed before retrying a tool call. Compare a small request with the original, note the UTC time and request ID, and check the API component. For a usage warning, see <a href="claude-rate-limits.html">limits and resets</a>. Keep API keys and private prompts out of support reports.</p>
     <h2>1. Your login has expired</h2>
     <p>
       By far the most common cause, and the one with the most misleading errors. Sessions expire
@@ -173,7 +178,7 @@
     <h2>Related</h2>
     <ul>
       <li><a href="claude-rate-limits.html">Claude usage limits: why you hit them and when they reset</a></li>
-      <li><a href="anthropic-status-vs-claude-status.html">Anthropic status vs Claude status: why they disagree</a></li>
+      <li><a href="https://isclaudedown.com/anthropic-status-vs-claude-status.html">Anthropic status vs Claude status: why they disagree</a></li>
       <li><a href="history.html">Claude outage history</a></li>
       <li><a href="badge.html">Embed a live Claude status badge</a></li>
     </ul>

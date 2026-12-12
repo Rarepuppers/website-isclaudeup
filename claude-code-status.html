@@ -56,7 +56,7 @@
        Hardcoding hex here failed WCAG on the light and cream themes (2.9:1 and
        2.7:1 against their backgrounds) because those tokens are darker there. */
     .cc-verdict { text-align: center; padding: 26px 18px 22px; }
-    .cc-verdict .cc-answer { font-size: clamp(44px, 11vw, 82px); font-weight: 900; line-height: 1; margin: 0 0 10px; letter-spacing: -.02em; color: var(--muted); }
+    .cc-verdict .cc-answer { font-size: clamp(28px, 8vw, 72px); font-weight: 900; line-height: 1; margin: 0 0 10px; letter-spacing: -.02em; color: var(--muted); }
     .cc-verdict .cc-sub { color: var(--muted); font-size: 16px; margin: 0; }
     body[data-state="up"]       .cc-answer { color: var(--up); }
     body[data-state="down"]     .cc-answer { color: var(--down); }
@@ -83,19 +83,19 @@
 <!-- /theme:generated -->
 
   <script defer src="events.js"></script>
+  <link rel="stylesheet" href="dashboard.css">
 </head>
-<body data-state="up">
+<body data-state="up" class="recovery">
   <main class="wrap legal">
     <header class="topbar">
-      <a class="brand" href="/">isclaudeup<span class="dot">.com</span></a>
+      <a class="brand" href="/"><svg aria-hidden="true" viewBox="0 0 32 32" stroke="currentColor" fill="none" stroke-width="2"><rect x="2" y="2" width="28" height="28" rx="9"/><path d="M6 16h5l3-8 4 16 3-8h5" stroke-width="2.6" stroke-linejoin="round"/></svg>isclaude<span>up</span>.com</a>
 <!-- nav:generated -->
     <nav aria-label="Primary">
       <ul class="nav-links">
         <li><a href="/">Status</a></li>
         <li><a href="history.html">History</a></li>
         <li><a href="guides.html">Guides</a></li>
-        <li><a href="badge.html">Badge</a></li>
-        <li><a href="sponsor.html">Sponsor</a></li>
+        <li><a href="/#signup">Recovery alerts</a></li>
       </ul>
     </nav>
 <!-- /nav:generated -->
@@ -166,6 +166,7 @@
     </p>
 
     <footer class="foot">
+      <div class="preferences" data-theme-slot>Appearance</div>
       <p class="foot-main">&copy; 2026 Is Claude Up &mdash; a project of Snackpack Universe.</p>
       <p class="foot-legal">
         <a href="/">Live status</a> &middot; <a href="history.html">Outage history</a> &middot;
@@ -199,10 +200,10 @@
   }
 
   var COPY = {
-    up:       { answer: "YES",     sub: "Claude Code is operational." },
-    degraded: { answer: "KINDA",   sub: "Claude Code is reporting degraded performance." },
-    down:     { answer: "NO",      sub: "Claude Code is reporting an outage." },
-    unknown:  { answer: "UNKNOWN", sub: "Anthropic does not currently publish a Claude Code component." }
+    up:       { answer: "Online",     sub: "Claude Code is operational." },
+    degraded: { answer: "Degraded",   sub: "Claude Code is reporting degraded performance." },
+    down:     { answer: "Outage",      sub: "Claude Code is reporting an outage." },
+    unknown:  { answer: "Unknown", sub: "Anthropic does not currently publish a Claude Code component." }
   };
 
   function render(data) {

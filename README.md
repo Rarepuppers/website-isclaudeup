@@ -37,11 +37,8 @@ Cached for 60 seconds.
 
 ## Why Claude Code has its own page
 
-Anthropic publishes six components — claude.ai, Claude API, Claude Console,
-Claude Code, Claude Cowork and Claude for Government — and they fail
-independently. A headline "All Systems Operational" banner averages all six, so
-Claude Code can be broken while the banner stays green. `claude-code-status.html`
-reads the feed and reports that one component on its own.
+Claude Code can fail while other Claude services remain operational.
+`claude-code-status.html` reports that component separately.
 
 The homepage verdict is scoped to claude.ai, Console, API and Claude Code. A
 Cowork-only or Government-only incident therefore does not report ordinary

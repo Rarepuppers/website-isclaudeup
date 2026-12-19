@@ -109,18 +109,21 @@ window.SITE = {
   // rel="sponsored noopener" so a paid placement never passes ranking signal.
   sponsors: [
     {
+      id: "atlas-quest",
       name: "Atlas Quest",
       blurb: "Free world geography games for your next five-minute break.",
       url: "https://atlas.snackpackuniverse.com/",
       logo: "assets/atlas-quest-mark.svg",
     },
     {
+      id: "snackpack-arcade",
       name: "Snackpack Arcade",
       blurb: "Free browser games. No install, no sign-in, no waiting.",
       url: "https://snackpackuniverse.com/play/",
       logo: "assets/snackpack-arcade-mark.svg",
     },
     {
+      id: "snack-haul",
       name: "Snack Haul",
       blurb: "Drive snack trucks and keep your cargo intact.",
       url: "/go/sponsor/snack-haul/",

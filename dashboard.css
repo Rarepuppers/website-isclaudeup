@@ -107,7 +107,7 @@ body .topbar{min-height:64px;gap:4px}.topbar .brand{font-size:18px}.brand svg{wi
 .hero{padding:22px 17px 17px}.eyebrow{font-size:10px;letter-spacing:.08em;margin-left:4px;max-width:74%}
 .robot{top:12px;right:0;height:121px;width:27%}.robot img{width:115%}.robot:before{box-shadow:0 0 0 15px #8195a910,0 0 0 16px #8195a91a}
 .hero-copy{max-width:none}.hero h1{font-size:clamp(23px,6.8vw,34px);margin:17px 0 6px;max-width:77%}#verdict{font-size:clamp(18px,5.1vw,25px);max-width:76%}
-.hero-note{font-size:14px;max-width:100%;margin:20px 0 15px}.actions{gap:8px}.actions button{font-size:14px;padding:11px;flex:1}.actions a{padding:10px 0;font-size:13px}
+.hero-note{font-size:14px;max-width:100%;margin:20px 0 15px;min-height:3em}.actions{gap:8px}.actions button{font-size:14px;padding:11px;flex:1}.actions a{padding:10px 0;font-size:13px}
 .dashboard{margin-top:14px;gap:14px}.dashboard>section,.history-intro,.history-list,.history-stats,.wrap>.faq,.sponsors,.more{padding:18px 17px 12px}
 .dashboard h2,.wrap>.faq h2,.sponsors h2{font-size:19px}#components .status-row{font-size:15px;padding:14px 0}#components{margin-top:13px}.health{font-size:13px}.service-name{gap:6px}
 .dashboard .signup>svg.symbol{float:left;margin:0 9px 0 0;width:23px;height:23px}.dashboard p.intro{font-size:14px}.signup small{margin-bottom:6px}

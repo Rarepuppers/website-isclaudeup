@@ -224,7 +224,13 @@
     <div class="dashboard">
       <section id="services">
         <h2>Service status</h2>
-        <ul id="components"></ul>
+        <!-- script.js replaces these rows. They hold the space so the page does not jump. -->
+        <ul id="components">
+          <li class="status-row"><span class="service-name" title="claude.ai"><svg viewBox="0 0 24 24" aria-hidden="true" class="symbol"><path d="M4 4h16v13H9l-5 4z"/></svg>Claude.ai</span><span class="health unknown">Checking…</span></li>
+          <li class="status-row"><span class="service-name" title="Claude Code"><svg viewBox="0 0 24 24" aria-hidden="true" class="symbol"><path d="M8 6l-6 6 6 6m8-12 6 6-6 6M14 4l-4 16"/></svg>Claude Code</span><span class="health unknown">Checking…</span></li>
+          <li class="status-row"><span class="service-name" title="Claude API (api.anthropic.com)"><svg viewBox="0 0 24 24" aria-hidden="true" class="symbol"><path d="M3 4h18v16H3zM7 9l3 3-3 3m6 0h4"/></svg>Claude API</span><span class="health unknown">Checking…</span></li>
+          <li class="status-row"><span class="service-name" title="Claude Console (platform.claude.com)"><svg viewBox="0 0 24 24" aria-hidden="true" class="symbol"><path d="M3 3h18v18H3zM3 9h18M9 9v12"/></svg>Console</span><span class="health unknown">Checking…</span></li>
+        </ul>
       </section>
       <section class="signup" id="signup">
         <svg class="symbol" aria-hidden="true" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21q2 2 4 0"/></svg>
